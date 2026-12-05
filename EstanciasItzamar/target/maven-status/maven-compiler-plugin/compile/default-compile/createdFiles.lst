@@ -1,0 +1,9 @@
+model\ReporteResumen.class
+service\BitacoraEstadisticasThread.class
+controller\EstanciaServlet.class
+dao\ConexionBD.class
+dao\EstanciaDAO.class
+exception\ValidacionNegocioException.class
+model\Estancia.class
+model\Reserva.class
+service\GestorEstanciasService.class
